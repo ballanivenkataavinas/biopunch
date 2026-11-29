@@ -48,7 +48,7 @@ Instead of treating every 09:01 AM missing log as an absence, BioPunch introduce
 
 ---
 
-## 4. Measurable Operational Impact (Illustrative Pilot Benchmarks)
+## 4. Measurable Operational Impact 
 
 *Note: Figures below reflect estimated operational improvements modeled for a 20-classroom campus deployment.*
 
