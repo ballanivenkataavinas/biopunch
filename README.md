@@ -57,7 +57,7 @@ Instead of treating every 09:01 AM missing log as an absence, BioPunch introduce
 | Metric | Before BioPunch (Manual Calls) | After BioPunch (Automated Dashboard) | Net Impact |
 | :--- | :--- | :--- | :--- |
 | **Daily Punch Compliance** | 62% | 96% - 98% | **34% to 36% improvement** |
-| **Average Student Idle Wait Time** | 12 - 18 mins / delayed class | < 3 mins (via standby dispatch) | **~0%+ reduction in lost class time** |
+| **Average Student Idle Wait Time** | 12 - 18 mins / delayed class | < 3 mins (via standby dispatch) | **80%+ reduction in lost class time** |
 | **Daily Ops Coordinator Time Spent** | 110 mins on follow-up calls | 20 mins monitoring exceptions | **1.5 hours saved daily** |
 | **Biometric Sync / Queue Friction** | Unlogged delays & manual registers | 10s Rolling QR + Geo/IP fallback | **Full audit trail with zero proxy punches** |
 
