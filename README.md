@@ -21,12 +21,12 @@ Instead of treating every 09:01 AM missing log as an absence, BioPunch introduce
 
 1. **Transit-Aware Live Grid (20 Classrooms):**
    * **Green (On-Time & In-Class):** Verified punch-in and active in classroom.
-   * **Orange (In-Transit / Buffer):** Biometric logged or within the 4–8 minute walking window between the HOD terminal and distant blocks—eliminating unnecessary panic calls.
+   * **Orange (In-Transit / Buffer):** Biometric logged or within the 4-8 minute walking window between the HOD terminal and distant blocks-eliminating unnecessary panic calls.
    * **Red (Action Required / Exception):** No log detected past `+8` to `+10` minutes; triggers immediate coordinator intervention and one-click standby trainer dispatch.
 2. **Tiered Escalation SOP:**
-   * `T+0 to T+5 min` — Grace transit buffer based on block walking distance.
-   * `T+5 to T+8 min` — Automated reminder alert queued.
-   * `T+8 to T+10+ min` — Red alert escalation + standby pool assignment to rescue the session.
+   * `T+0 to T+5 min` - Grace transit buffer based on block walking distance.
+   * `T+5 to T+8 min` - Automated reminder alert queued.
+   * `T+8 to T+10+ min` - Red alert escalation + standby pool assignment to rescue the session.
 3. **Zero-Hardware-Dependency Fallback:**
    * If the physical biometric terminal lags or fails to sync, trainers scan a **10-second rolling QR code** via the company scanner app, validated against **Campus IP subnet (`172.16.42.x`)** and **GPS geofencing (<50m radius)** to prevent off-campus proxy punches.
 
@@ -54,8 +54,8 @@ Instead of treating every 09:01 AM missing log as an absence, BioPunch introduce
 
 | Metric | Before BioPunch (Manual Calls) | After BioPunch (Automated Dashboard) | Net Impact |
 | :--- | :--- | :--- | :--- |
-| **Daily Punch Compliance** | ~62% | ~96% – 98% | **+34% to +36% improvement** |
-| **Average Student Idle Wait Time** | 12 – 18 mins / delayed class | < 3 mins (via standby dispatch) | **~80%+ reduction in lost class time** |
+| **Daily Punch Compliance** | ~62% | ~96% - 98% | **+34% to +36% improvement** |
+| **Average Student Idle Wait Time** | 12 - 18 mins / delayed class | < 3 mins (via standby dispatch) | **~80%+ reduction in lost class time** |
 | **Daily Ops Coordinator Time Spent** | ~110 mins on follow-up calls | ~20 mins monitoring exceptions | **~1.5 hours saved daily** |
 | **Biometric Sync / Queue Friction** | Unlogged delays & manual registers | 10s Rolling QR + Geo/IP fallback | **Full audit trail with zero proxy punches** |
 
