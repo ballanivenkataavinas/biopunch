@@ -1,4 +1,4 @@
-# BioPunch — Campus EdTech Trainer Biometric & Operations Dashboard
+# BioPunch - Campus EdTech Trainer Biometric & Operations Dashboard
 
 **BioPunch** is a real-time operations command center built to track biometric punch-in/punch-out compliance, manage morning transit bottlenecks, and prevent student idle time across 20 university classrooms.
 
