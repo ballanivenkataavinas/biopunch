@@ -11,7 +11,7 @@
 Managing 20 EdTech trainers across multiple academic blocks in a large university campus creates recurring daily friction during peak morning lecture hours (**09:00 AM IST**):
 
 * **Hardware Bottleneck:** A single centralized biometric machine near the HOD office creates long queues at 08:55 AM - 09:05 AM when faculty and trainers rush to clock in simultaneously.
-* **Walking Transit Delay:** Classrooms across distant blocks (CS, Mech, MBA, Tech Annex) require a 4–5 minute walk from the biometric terminal, causing false "late" flags even when trainers arrived on campus on time.
+* **Walking Transit Delay:** Classrooms across distant blocks (CS, Mech, MBA, Tech Annex) require a 4-5 minute walk from the biometric terminal, causing false "late" flags even when trainers arrived on campus on time.
 * **Blind Spots & Sync Failures:** Biometric hardware delays or fingerprint read failures leave operations coordinators unaware of whether a trainer is walking to class, stuck at the machine, or absent.
 * **Reactive Manual Follow-ups:** Operations interns waste 1.5+ hours every morning making repetitive phone calls and walking across blocks while students sit idle waiting for lectures to start.
 
